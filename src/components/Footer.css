@@ -1,0 +1,168 @@
+.footer {
+  background-color: #000;
+  color: #fff;
+  padding: 40px;
+  position: relative;
+  z-index: 100;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-left {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-link {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.footer-link:hover {
+  opacity: 1;
+}
+
+.footer-categories {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.footer-categories .footer-link {
+  font-size: 16px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.footer-links .footer-link {
+  font-size: 16px;
+}
+
+.footer-social {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.social-link {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.social-link:hover {
+  opacity: 1;
+}
+
+.social-icon {
+  width: 16px;
+  height: 16px;
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+}
+
+.social-link:hover .social-icon {
+  opacity: 1;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  width: 100%;
+}
+
+.footer-bottom p {
+  font-size: 12px;
+  color: #fff;
+  opacity: 0.5;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 30px 20px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .footer-left {
+    justify-content: center;
+  }
+
+  .footer-categories {
+    gap: 15px;
+    margin-bottom: 30px;
+  }
+
+  .footer-categories .footer-link {
+    font-size: 12px;
+  }
+
+  .footer-links {
+    gap: 15px;
+    margin-bottom: 30px;
+  }
+
+  .footer-links .footer-link {
+    font-size: 12px;
+  }
+
+  .footer-social {
+    gap: 15px;
+    margin-bottom: 30px;
+  }
+
+  .footer-link {
+    font-size: 12px;
+  }
+
+  .social-link {
+    font-size: 12px;
+  }
+
+  .social-icon {
+    width: 12px;
+    height: 12px;
+  }
+
+  .footer-bottom {
+    margin-top: 30px;
+    padding-top: 30px;
+  }
+
+  .footer-bottom p {
+    font-size: 10px;
+  }
+} 

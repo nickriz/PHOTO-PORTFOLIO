@@ -1,0 +1,41 @@
+.main-content {
+  margin-top: 100px; /* Add space for the fixed nav bar */
+  min-height: calc(100vh - 100px);
+}
+
+.prev-project-overlay,
+.next-project-overlay {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 20px;
+  z-index: 10;
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.prev-project-overlay {
+  left: 0;
+}
+
+.next-project-overlay {
+  right: 0;
+}
+
+.prev-project-overlay:hover,
+.next-project-overlay:hover {
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  .prev-project-overlay,
+  .next-project-overlay {
+    display: none;
+  }
+} 

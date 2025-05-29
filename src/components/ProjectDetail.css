@@ -1,0 +1,48 @@
+.project-brief {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 0 20px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333;
+  text-align: left;
+}
+
+.project-title {
+  font-size: 24px;
+  font-weight: 500;
+  margin: 20px 0 10px;
+  text-align: center;
+}
+
+.project-category {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.project-info-table {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px 16px;
+  padding: 20px;
+  background: #f5f5f5;
+  border-radius: 4px;
+}
+
+.info-label {
+  font-weight: 500;
+  color: #666;
+  font-size: 12px;
+}
+
+.info-value {
+  color: #333;
+  font-size: 12px;
+}
+
+.project-content {
+  margin-top: 100px; /* Add space for the fixed nav bar */
+} 
