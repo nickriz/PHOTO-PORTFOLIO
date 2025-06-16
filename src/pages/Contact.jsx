@@ -10,7 +10,7 @@ function Contact() {
       <main className="page-content">
         <div className="contact-container">
           <h1 className="contact-title">Contact me at:</h1>
-          <a href="mailto:photo@yiannosmaroulakis.com" className="contact-email">photo@yiannosmaroulakis.com</a>
+          <a href="mailto:maroulakisgiannos@gmail.com" className="contact-email">maroulakisgiannos@gmail.com</a>
         </div>
       </main>
       <Footer />

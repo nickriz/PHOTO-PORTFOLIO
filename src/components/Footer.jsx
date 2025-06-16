@@ -51,7 +51,7 @@ const Footer = () => {
           </svg>
         </a>
         <a 
-          href="mailto:photo@yiannosmaroulakis.com" 
+          href="mailto:maroulakisgiannos@gmail.com" 
           className="social-link"
         >
           <svg className="social-icon" viewBox="0 0 24 24" fill="currentColor">

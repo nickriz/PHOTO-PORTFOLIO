@@ -42,6 +42,8 @@ function MainContent() {
   };
 
   const handleNextImage = (e) => {
+    console.log("print next event:", e);
+
     if (e) e.stopPropagation();
     if (isTransitioning) return;
     

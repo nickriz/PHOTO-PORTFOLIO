@@ -75,7 +75,7 @@ const projectImages = {
     'cover.jpg', 'a.jpg', 'b.jpg', 'c.jpg', 'd.jpg', 'e.jpg', 'f.jpg'
   ],
   THEA: [
-    'cover.jpg', 'a.jpg', 'b.jpg', 'c.jpg', 'd.jpg', 'e.jpg', 'f.jpg'
+    'cover.jpg', 'a.jpg', 'b.jpg', 'c.jpg', 'd.jpg', 'e.jpg'
   ],
   PSISTAGRAM: [
     'cover.jpg', 'a.jpg', 'b.jpg', 'c.jpg', 'd.jpg', 'e.jpg', 'f.jpg'
@@ -101,6 +101,31 @@ const projectImages = {
   'PANOS BARMAXIS CHEF': [
     'cover.jpg', 'a.jpg', 'b.jpg', 'c.jpg', 'd.jpg'
   ],
+  '101JELLYFISH': [
+    'cover.jpg', 'a.jpg', 'b.jpg', 'c.jpg', 'd.jpg', 'e.jpg', 'f.jpg', 'g.jpg', 'h.jpg', 'i.jpg', 'j.jpg'
+  ],
+  'MARGARITA PAGOUNI': [
+    'cover.jpg', 'a.jpg', 'b.jpg', 'c.jpg', 'd.jpg', 'e.jpg'
+  ],
+  'Athens Unposed' : [
+        'cover.jpg', 'a.jpg', 'b.jpg', 'c.jpg', 'd.jpg', 'e.jpg', 'f.jpg', 'g.jpg', 'h.jpg', 'i.jpg'
+  ],
+  'Smoke & Steel' : [
+         'a.jpg', 'b.jpg', 'c.jpg', 'd.jpg', 'e.jpg', 'f.jpg', 
+  ],
+  'WocUP' : [
+     'cover.jpg', 'a.jpg', 'b.jpg', 'c.jpg', 'd.jpg', 'e.jpg'
+  ],
+  'CA PEOPLE' : [
+     'cover.jpg', 'a.jpg', 'b.jpg', 'c.jpg'
+  ],
+  'NADIA BRAVOU': [
+      'cover.jpg', 'a.jpg', 'b.jpg', 'c.jpg', 'd.jpg'
+  ],
+  'COACH SPYROS': [
+      'cover.jpg', 'a.jpg', 'b.jpg', 'c.jpg', 'd.jpg'
+  ]
+   
   // Add more projects here as needed
 };
 
@@ -134,6 +159,15 @@ const projectFolders = {
   'SYKATO': 'SYKATO',
   'Chasing Wind': 'CHASING WIND',
   'PANOS BARMAXIS CHEF': 'PANOS BARMAXIS CHEF',
+  'MARGARITA PAGOUNI': "MARGARITA PAGOUNI",
+  '101JELLYFISH': '101JELLYFISH',
+  'Athens Unposed': 'Athens Unposed',
+  'Smoke & Steel': 'Smoke & Steel',
+  'WocUp': 'WocUp',
+  'CA PEOPLE': 'CA PEOPLE',
+  'NADIA BRAVOU': 'NADIA BRAVOU',
+  'COACH SPYROS': 'COACH SPYROS'
+
   
   // ...add all other projects here as needed
 };
@@ -181,27 +215,52 @@ const getProjectBrief = (projectName) => {
     case 'THEALOS':
       return 'This social media project for Thealos Restaurant uses natural light to capture the Greek authenticity of the venue. Shot in July 2023 at Assos, Corinthia, the images highlight the restaurant\'s coastal atmosphere and culinary offerings.';
     case 'ACHINOS':
-      return 'A social media project for Achinos Restaurant, captured in August 2023 at Loutraki, Corinthia. Using natural daylight, the photographer creates authentic imagery that showcases the venue\'s seaside character and fresh seafood dishes.';
+      return 'A social media project for Achinos Restaurant, captured in August 2023 at Lechaio, Corinthia. Using natural daylight, the photographer creates authentic imagery that showcases the venue\'s seaside character and fresh seafood dishes.';
     case 'THEA':
-      return 'This social media project for Thea Restaurant captures the essence of the venue. Shot in September 2023 at Loutraki, Corinthia, the images create a sophisticated visual narrative that promotes the restaurant\'s elegant atmosphere and culinary artistry.';
+      return 'This social media project for Thea Restaurant captures the essence of the venue. Shot in September 2023 at Assos, Corinthia, the images create a sophisticated visual narrative that promotes the restaurant\'s elegant atmosphere and culinary artistry.';
     case 'PSISTAGRAM':
-      return 'A social media project for Psistagram, captured in October 2023 at Loutraki, Corinthia. The photographer creates authentic imagery that showcases its modern grilling concept.';
+      return 'A social media project for Psistagram, captured in October 2023 at Vrachati, Corinthia. The photographer creates authentic imagery that showcases its modern grilling concept.';
     case 'LE CACAOYER':
-      return 'This social media project for Le Cacaoyer combines studio and natural light photography to capture the essence of the venue. Shot in November 2023 at Loutraki, Corinthia, the images create a sophisticated visual narrative that highlights the restaurant\'s French-inspired cuisine and elegant atmosphere.';
+      return 'This social media project for Le Cacaoyer combines studio and natural light photography to capture the essence of the venue. Shot in November 2023 at Corinth, Corinthia, the images create a sophisticated visual narrative that highlights the restaurant\'s French-inspired cuisine and elegant atmosphere.';
     case 'CHAVON':
-      return 'This social media project for Chavon Restaurant captures the rich style of the venue. Shot in December 2023 at Loutraki, Corinthia, the images create a sophisticated visual narrative highlighting its Mediterranean cuisine and warm atmosphere.';
+      return 'This social media project for Chavon Restaurant captures the rich style of the venue. Shot in December 2023 at Vrachati, Corinthia, the images create a sophisticated visual narrative highlighting its Mediterranean cuisine and warm atmosphere.';
     case 'EVIVA':
-      return 'A social media project for Eviva Restaurant, captured in January 2024 at Loutraki, Corinthia. With natural daylight, the photographer creates authentic imagery that showcases its authentic Greek cuisine and grilling experience.';
+      return 'A social media project for Eviva Restaurant, captured in January 2024 at Vochaiko, Corinthia. With natural daylight, the photographer creates authentic imagery that showcases its authentic Greek cuisine and grilling experience.';
     case 'AMELIORATE JEWELS':
-      return 'This social media project for Ameliorate Jewels captures the brand\'s style. Shot in February 2024 at the studio, the images create a sophisticated narrative that highlights the jewelry\'s intricate details and elegant craftsmanship.';
+      return 'This social media project for Ameliorate Jewels captures the brand\'s style. Shot in February 2024 at the Yiannos Studio, the images create a sophisticated narrative that highlights the jewelry\'s intricate details and elegant craftsmanship.';
     case 'SYKATO':
-      return 'A social media project for Sykato, shot in March 2024 at the studio. Captured with natural daylight in clean backgrounds, the photographer creates authentic imagery that showcases the brand\'s contemporary jewelry designs and artistic vision.';
+      return 'A social media project for Sykato, shot in June 2021 at the Yiannos Studio. Captured with natural daylight in clean backgrounds, the photographer creates authentic imagery that showcases the brand\'s contemporary jewelry designs and artistic vision.';
     case 'PANOS BARMAXIS CHEF':
-      return 'A social media project for Panos Barmaxis Chef, captured in May 2024 in the chef\'s restaurant kitchen. The photographer creates authentic imagery that showcases the chef\'s culinary artistry and signature dishes.';
+      return 'A social media project for Panos Barmaxis Chef, captured in December 2021 in the chef\'s restaurant kitchen. The photographer creates authentic imagery that showcases the chef\'s culinary artistry and signature dishes.';
     case 'RAMUS':
       return 'This studio photography project showcases Ramus Extra Virgin Olive Oil through a series of high-quality, visually compelling images designed for advertising purposes. Shot in March 2025 at the Studio, the work captures the product with a clean and refined aesthetic, emphasizing its premium character and artisanal essence.';
     case 'Chasing Wind':
       return 'This outdoor photography uses daylight to capture the windsurfing experience. The natural environment and the activity performed by professionals create unique memories that highlight the difficulty of the sport in this unique landscape in Vrachati, Corinthia.';
+    
+    case 'MARGARITA PAGOUNI':
+      return 'This business portrait series for Margarita Pagouni, a graphic designer, combines studio and natural light to craft a clean and professional narrative. Shot in March 2025 at her office, the session captures both structured workspace moments and relaxed portraits, offering a well-rounded depiction of her creative identity. The imagery supports her online presence with a balance of clarity, warmth, and visual coherence tailored for her website.';
+    
+    case '101JELLYFISH':
+      return 'This studio project featuring Atart & Pplek uses dramatic flash lighting to craft a bold visual identity for the duo’s #101Jellyfish party production. Captured in April 2023 at Kaplanidis Studio, the shoot embraces high-contrast lighting and graphic compositions that echo the energy and underground aesthetic of their event series. The result is a striking, stylized portrait series that visually amplifies their creative direction and performance persona.';
+    
+    case 'Athens Unposed':
+      return 'This Instagram-focused project featuring Ilianna and Marios blends flash and natural light to deliver an expressive and streetwise aesthetic. Shot in April 2023 in Pangrati, Athens, the series moves fluidly between urban textures and soft sunset tones—balancing edgy, spontaneous moments with stylized portraiture. The resulting images offer a visual dialogue that feels both raw and curated, crafted to resonate with the energy and identity of the digital generation.';
+
+    case 'Smoke & Steel':
+      return 'This personal project for Giannis Malboro Bike captures the spirit of freedom and individuality through a mix of natural light and night photography. Shot in January 2021 in Lechaio, Corinthia, the images were created to support the promotion and sale of the motorcycle. The series merges golden-hour warmth with moody nocturnal tones, delivering a raw, cinematic atmosphere that highlights both the machine’s design and the rider’s presence.';
+    
+    case 'COACH SPYROS':
+      return 'This social media project featuring Spyros captures the intensity and rhythm of competitive table tennis through the subtle nuances of indoor lighting. Shot in March 2025 at SEF in Piraeus, the series blends candid moments with focused coaching interactions to deliver a visual story rooted in discipline and passion. The result is a raw yet composed narrative that highlights the human presence behind the sport, shaped with a documentary-style aesthetic.';  
+    
+    case 'WocUP':
+      return 'This business portrait series for WOCUP blends studio precision with ambient natural light to present a clean and contemporary professional image. Captured in April 2025 at their own premises, the session was crafted to enhance the company’s website with approachable yet polished visuals. The portraits strike a balance between formal and candid, offering a clear visual identity that reflects the team\'s confidence and ethos.';
+    
+    case 'CA PEOPLE':
+      return 'For this project, the photographer blends the simplicity of daylight with a natural, candid approach to capture the spirit of the Coffee Attitude team. Shot in February 2023 at the company’s offices, the series serves as a business portrait session that highlights personality, cohesion, and brand identity. The images reflect authenticity and warmth, aligning the company’s human side with its professional vision.';
+
+    case 'NADIA BRAVOU':
+      return 'This business portrait project for gynecologist Konstantina Bravou was captured in February 2025 at her office using a blend of natural and studio lighting. The images were created to enhance her professional website with a warm and approachable yet confident presence. From reception to consultation, the visuals highlight the human-centered care of her practice, offering a polished narrative that balances trust, clarity, and professionalism.';
+    
     default:
       return '';
   }
@@ -214,12 +273,21 @@ const ProjectDetail = () => {
 
   // Decode the project name from URL
   const decodedProjectName = decodeURIComponent(projectName);
+  console.log("decodedProjectName: ", decodedProjectName);
 
   // Use mapped folder name for project
   const folderProjectName = projectFolders[decodedProjectName] || decodedProjectName;
+  console.log("folderProjectName: ", folderProjectName);
+
   const categoryFolder = categoryFolders[category] || category;
+  console.log("categoryFolder: ", categoryFolder);
+
   const basePath = `/images/${categoryFolder}/${folderProjectName}/web/`;
+  console.log("basePath: ", basePath);
+
   const imageList = projectImages[folderProjectName] || projectImages[decodedProjectName] || [];
+  console.log("imageList: ", imageList);
+
 
   // Read project info from INFO.txt
   useEffect(() => {
@@ -250,58 +318,79 @@ const ProjectDetail = () => {
     fetchProjectInfo();
   }, [basePath]);
 
-  // Distribute images for columns
-  let leftCol = [];
-  let rightCol = [];
-  if (imageList.length > 0) {
-    // If cover.jpg exists, put it first in leftCol
-    const coverIdx = imageList.findIndex(img => img.toLowerCase() === 'cover.jpg');
-    if (coverIdx !== -1) {
-      leftCol.push(basePath + imageList[coverIdx]);
-      const rest = imageList.slice(0, coverIdx).concat(imageList.slice(coverIdx + 1));
-      rest.forEach((img, i) => {
-        if (i % 2 === 0) {
-          leftCol.push(basePath + img);
-        } else {
-          rightCol.push(basePath + img);
-        }
-      });
-      if (
-        leftCol.length > 1 &&
-        decodedProjectName.replace(/\s+/g, '').toUpperCase() !== 'GIAGIAMAS'
-      ) {
-        const lastLeft = leftCol.pop();
-        rightCol.unshift(lastLeft);
-      }
-    } else {
-      imageList.forEach((img, i) => {
-        if (i % 2 === 0) {
-          leftCol.push(basePath + img);
-        } else {
-          rightCol.push(basePath + img);
-        }
-      });
-      if (
-        leftCol.length > 1 &&
-        decodedProjectName.replace(/\s+/g, '').toUpperCase() !== 'GIAGIAMAS'
-      ) {
-        const lastLeft = leftCol.pop();
-        rightCol.unshift(lastLeft);
-      }
-    }
-    // Remove the last photo from leftCol for YOLO
-    if (decodedProjectName.replace(/\s+/g, '').toUpperCase() === 'YOLO' && leftCol.length > 0) {
-      leftCol.pop();
-      // Insert c.jpg after b.jpg in rightCol
-      const cImgPath = basePath + 'c.jpg';
-      const bImgIndex = rightCol.findIndex(img => img.endsWith('b.jpg'));
-      if (bImgIndex !== -1) {
-        rightCol.splice(bImgIndex + 1, 0, cImgPath);
-      } else {
-        rightCol.push(cImgPath);
-      }
-    }
+let leftCol = [];
+let rightCol = [];
+
+if (imageList.length > 0) {
+  const coverIdx = imageList.findIndex(img => img.toLowerCase() === 'cover.jpg');
+  const reordered = [...imageList];
+
+  if (coverIdx !== -1) {
+    reordered.splice(coverIdx, 1); // remove cover.jpg
+    reordered.unshift('cover.jpg'); // put it at the beginning only once
   }
+  // Split: left gets one more than right if odd number
+  const splitIndex = Math.ceil(reordered.length / 2);
+  leftCol = reordered.slice(0, splitIndex).map(img => basePath + img);
+  rightCol = reordered.slice(splitIndex).map(img => basePath + img);
+  
+  // console.log("Reordered length: ", reordered.length);
+  // console.log("Images: ", reordered);
+
+}
+
+  // Distribute images for columns
+  // let leftCol = [];
+  // let rightCol = [];
+  // if (imageList.length > 0) {
+  //   // If cover.jpg exists, put it first in leftCol
+  //   const coverIdx = imageList.findIndex(img => img.toLowerCase() === 'cover.jpg');
+  //   if (coverIdx !== -1) {
+  //     leftCol.push(basePath + imageList[coverIdx]);
+  //     const rest = imageList.slice(0, coverIdx).concat(imageList.slice(coverIdx + 1));
+  //     rest.forEach((img, i) => {
+  //       if (i % 2 === 0) {
+  //         leftCol.push(basePath + img);
+  //       } else {
+  //         rightCol.push(basePath + img);
+  //       }
+  //     });
+  //     if (
+  //       leftCol.length > 1 &&
+  //       decodedProjectName.replace(/\s+/g, '').toUpperCase() !== 'GIAGIAMAS'
+  //     ) {
+  //       const lastLeft = leftCol.pop();
+  //       rightCol.unshift(lastLeft);
+  //     }
+  //   } else {
+  //     imageList.forEach((img, i) => {
+  //       if (i % 2 === 0) {
+  //         leftCol.push(basePath + img);
+  //       } else {
+  //         rightCol.push(basePath + img);
+  //       }
+  //     });
+  //     if (
+  //       leftCol.length > 1 &&
+  //       decodedProjectName.replace(/\s+/g, '').toUpperCase() !== 'GIAGIAMAS'
+  //     ) {
+  //       const lastLeft = leftCol.pop();
+  //       rightCol.unshift(lastLeft);
+  //     }
+  //   }
+  //   // Remove the last photo from leftCol for YOLO
+  //   if (decodedProjectName.replace(/\s+/g, '').toUpperCase() === 'YOLO' && leftCol.length > 0) {
+  //     leftCol.pop();
+  //     // Insert c.jpg after b.jpg in rightCol
+  //     const cImgPath = basePath + 'c.jpg';
+  //     const bImgIndex = rightCol.findIndex(img => img.endsWith('b.jpg'));
+  //     if (bImgIndex !== -1) {
+  //       rightCol.splice(bImgIndex + 1, 0, cImgPath);
+  //     } else {
+  //       rightCol.push(cImgPath);
+  //     }
+  //   }
+  // }
 
   // Debug: log columns before rendering
   console.log('Rendering leftCol:', leftCol);
@@ -321,7 +410,15 @@ const ProjectDetail = () => {
             {leftCol.map((src) => (
               <img key={src} src={src} alt={decodedProjectName} onError={e => { e.target.style.display = 'none'; }} />
             ))}
-            {!isLoading && Object.keys(projectInfo).length > 0 && (
+            
+          </div>
+          <div className="photo-col right-col">
+            {rightCol.map(src => (
+              <img key={src} src={src} alt={decodedProjectName} onError={e => { e.target.style.display = 'none'; }} />
+            ))}
+
+          {!isLoading && Object.keys(projectInfo).length > 0 && (
+            <div style={{marginTop: 'auto'}}>
               <div className="project-info-table">
                 {Object.entries(projectInfo).map(([key, value]) => (
                   <React.Fragment key={key}>
@@ -330,13 +427,11 @@ const ProjectDetail = () => {
                   </React.Fragment>
                 ))}
               </div>
-            )}
-          </div>
-          <div className="photo-col">
-            {rightCol.map(src => (
-              <img key={src} src={src} alt={decodedProjectName} onError={e => { e.target.style.display = 'none'; }} />
-            ))}
-          </div>
+            </div>
+           )}
+        </div>
+
+         
         </div>
       </main>
       <Footer />

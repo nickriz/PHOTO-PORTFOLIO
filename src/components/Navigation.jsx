@@ -120,13 +120,32 @@ const Navigation = () => {
         ) : (
           <div className="mobile-header">
             <div className="mobile-brand">YIANNOS MAROULAKIS</div>
-            <button className="mobile-menu-btn" onClick={toggleMobileMenu}>
-              {isMobileMenuOpen ? '×' : '☰'}
-            </button>
+              <div className="nav-wrapper">
+                <div className="nav-fade-left"> </div>
+                  <nav className="nav-categories">
+                      {categories.slice(0, 4).map((cat, index) => (
+                        <button
+                          id={`mobile-cat-${index}`}
+                          key={cat.name}
+                          className={`category-btn ${index === activeCategory ? 'active' : ''}`}
+                          onClick={(e) => {
+                            document.getElementById(`mobile-cat-${index}`)?.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+                            
+                            if (cat.name === 'Contact') handleContactClick();
+                            else if (cat.name === 'About') handleAboutClick();
+                            else handleCategoryClick(index);
+                          }}
+                        >
+                          {cat.name}
+                        </button>
+                      ))}
+                    </nav>
+              <div class="nav-fade-right"></div>
+           </div>
           </div>
         )}
       </header>
-      {isMobile && isMobileMenuOpen && (
+      {/* {isMobile && isMobileMenuOpen && (
         <div className="mobile-menu open">
           {categories.map((cat, index) => (
             <button
@@ -142,7 +161,7 @@ const Navigation = () => {
             </button>
           ))}
         </div>
-      )}
+      )} */}
     </>
   );
 };

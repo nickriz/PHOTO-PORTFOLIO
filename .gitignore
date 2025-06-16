@@ -1,0 +1,56 @@
+# Node modules (never upload this!)
+node_modules/
+
+# Build output (auto-generated)
+build/
+dist/
+
+# Local environment settings
+.env
+.env.*.local
+
+# VSCode settings (optional, personal)
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Dependency lock files (if you use one, ignore the others)
+# Choose one depending on your package manager:
+# package-lock.json    <-- for npm
+# yarn.lock            <-- for yarn
+# pnpm-lock.yaml       <-- for pnpm
+
+# Optional: IntelliJ/WebStorm
+.idea/
+
+# Optional: coverage reports
+coverage/
+
+# Optional: local test results
+*.test.ts.snap
+*.test.js.snap
+*.test.jsx.snap
+
+# Optional: SASS/SCSS cache
+.sass-cache/
+
+# Optional: Mac/Linux trash
+.trash/
+
+# Optional: temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+*.bak
+
+# Optional: react-scripts cache (if using CRA)
+.cache/

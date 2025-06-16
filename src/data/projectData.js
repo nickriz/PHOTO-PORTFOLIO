@@ -71,25 +71,42 @@ export const categories = [
       'PSISTAGRAM',
       'LE CACAOYER',
       'CHAVON',
-      'EVIVA'
+      'EVIVA',
     ]
   },
   {
     name: 'People & Stories',
     images: [
-      '/images/PEOPLE & STORIES/AMELIORATE JEWELS/web/cover.jpg',
-      '/images/PEOPLE & STORIES/SYKATO/web/cover.jpg',
-      '/images/PEOPLE & STORIES/CHASING WIND/web/cover.jpg',
-      '/images/PEOPLE & STORIES/PANOS BARMAXIS CHEF/web/cover.jpg'
+      '/images/PEOPLE & STORIES/101JELLYFISH/web/cover.jpg', //1
+      '/images/PEOPLE & STORIES/MARGARITA PAGOUNI/web/cover.jpg', //2
+      '/images/PEOPLE & STORIES/NADIA BRAVOU/web/cover.jpg', //3
+      '/images/PEOPLE & STORIES/WocUP/web/cover.jpg', //4
+      '/images/PEOPLE & STORIES/CA PEOPLE/web/cover.jpg', //5
+      '/images/PEOPLE & STORIES/Athens Unposed/web/cover.jpg', //6
+      '/images/PEOPLE & STORIES/Smoke & Steel/web/cover.jpg', //7
+      '/images/PEOPLE & STORIES/COACH SPYROS/web/cover.jpg', //8
+      '/images/PEOPLE & STORIES/AMELIORATE JEWELS/web/cover.jpg', //9
+      '/images/PEOPLE & STORIES/SYKATO/web/cover.jpg', //10
+      '/images/PEOPLE & STORIES/PANOS BARMAXIS CHEF/web/cover.jpg', //12
+      '/images/PEOPLE & STORIES/CHASING WIND/web/cover.jpg', //13
+
     ],
     projects: [
+      '101JELLYFISH',
+      'MARGARITA PAGOUNI',
+      'NADIA BRAVOU',
+      'WocUP',
+      'CA PEOPLE',
+      'Athens Unposed',
+      'Smoke & Steel',
+      'COACH SPYROS',
       'AMELIORATE JEWELS',
       'SYKATO',
+      'PANOS BARMAXIS CHEF',
       'Chasing Wind',
-      'PANOS BARMAXIS CHEF'
     ]
   },
-  {
+  { 
     name: 'About',
     images: [],
     projects: []
