@@ -18,6 +18,23 @@ function MainContent() {
   // Minimum swipe distance (in px)
   const minSwipeDistance = 50;
 
+  useEffect(() => {
+    const previousCategory = Number(sessionStorage.getItem('previousCategory'));
+    const storedCategory = Number(sessionStorage.getItem('activeCategory'));
+    const storedImageIndex = Number(sessionStorage.getItem('currentImageIndex'));
+    
+
+    if (storedCategory !== null) {
+      setActiveCategory(storedCategory);
+      if(previousCategory === storedCategory){
+        setCurrentImageIndex(storedImageIndex || 0);
+      } else{
+        setCurrentImageIndex(0);
+      }
+
+    }
+  }, []);
+  
   // Handle window resize
   useEffect(() => {
     const handleResize = () => {
@@ -30,11 +47,28 @@ function MainContent() {
 
   // Handle navigation state from ProjectDetail
   useEffect(() => {
-    if (location.state?.activeCategory !== undefined) {
-      setActiveCategory(location.state.activeCategory);
-      setCurrentImageIndex(0);
+    const activeCategoryTemp = Number(location.state?.activeCategory ?? 1);
+    console.log('activeCategoryTemp: ', activeCategoryTemp);
+    if (activeCategoryTemp !== undefined) {
+      let storedImageIndex = 0;
+      setActiveCategory(activeCategoryTemp);
+      let previousCategory = Number(sessionStorage.getItem('previousCategory'));
+      if(previousCategory){
+        previousCategory = previousCategory;
+      }
+      
+      console.log('previousCategory: ', previousCategory);
+
+      if(previousCategory === activeCategoryTemp){
+        storedImageIndex = sessionStorage.getItem('currentImageIndex');
+      }
+      setCurrentImageIndex(storedImageIndex);
     }
   }, [location]);
+
+
+
+
 
   const handleCategoryClick = (index) => {
     setActiveCategory(index);
@@ -50,7 +84,7 @@ function MainContent() {
     setDirection('next');
     setIsTransitioning(true);
     
-    const nextIndex = (currentImageIndex + 1) % categories[activeCategory].images.length;
+    const nextIndex = (Number(currentImageIndex) + 1) % categories[activeCategory]?.images?.length;
     setCurrentImageIndex(nextIndex);
     
     setTimeout(() => {
@@ -66,8 +100,8 @@ function MainContent() {
     setIsTransitioning(true);
     
     const prevIndex = currentImageIndex === 0 
-      ? categories[activeCategory].images.length - 1 
-      : currentImageIndex - 1;
+      ? categories[activeCategory]?.images?.length - 1 
+      : Number(currentImageIndex) - 1;
     setCurrentImageIndex(prevIndex);
     
     setTimeout(() => {
@@ -112,15 +146,20 @@ function MainContent() {
       
       <main className="main-content">
         <section className="image-container">
-          {categories[activeCategory].images.length > 0 && (
+          {categories[activeCategory]?.images?.length > 0 && (
             <>
               <div className="image-info">
                 {categories[activeCategory].projects.length > 0 && (
                   <h2>{categories[activeCategory].projects[currentImageIndex]}</h2>
                 )}
-                <Link 
+                <Link
                   to={`/project/${categories[activeCategory].name}/${categories[activeCategory].projects[currentImageIndex]}`}
                   className="view-project-btn"
+                  onClick={() => {
+                    sessionStorage.setItem('previousCategory', activeCategory);
+                    sessionStorage.setItem('activeCategory', activeCategory);
+                    sessionStorage.setItem('currentImageIndex', currentImageIndex);
+                  }}
                 >
                   View Project
                 </Link>
@@ -175,7 +214,7 @@ function MainContent() {
                 />
 
                 {/* Next image */}
-                {currentImageIndex < categories[activeCategory].images.length - 1 && (
+                {currentImageIndex < categories[activeCategory]?.images?.length - 1 && (
                   <img
                     src={categories[activeCategory].images[currentImageIndex + 1]}
                     alt={categories[activeCategory].projects[currentImageIndex + 1]}
@@ -184,9 +223,9 @@ function MainContent() {
                 )}
 
                 {/* Project Counter */}
-                {categories[activeCategory].images.length > 0 && (
+                {categories[activeCategory]?.images?.length > 0 && (
                   <div className="image-counter">
-                    {currentImageIndex + 1}/{categories[activeCategory].images.length}
+                    {Number(currentImageIndex) + 1}/{categories[activeCategory]?.images?.length}
                   </div>
                 )}
               </div>

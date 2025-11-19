@@ -66,15 +66,20 @@
 
 .mobile-header {
   display: flex;
-  justify-content: space-between;
+  flex-direction: column;
   align-items: center;
+  padding: 0.5rem 1rem;
+  gap: 0.4rem;
+  background-color: black;
   width: 100%;
 }
 
 .mobile-brand {
-  font-size: 12px;
-  font-weight: 500;
-  color: #fff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 0.5rem;
+  color: white;
 }
 
 .mobile-menu-btn {
@@ -108,68 +113,57 @@
 
 @media (max-width: 768px) {
   .mobile-header {
-    padding: 1rem;
     background-color: black;
-    overflow: visible; /* <- Important */
-      width: 100%;
+    padding: 1rem 0;
     display: flex;
     flex-direction: column;
+    width: 100vw;
+    overflow: hidden;
+  }
 
+  .mobile-brand {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    margin-bottom: 0.5rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .nav-wrapper {
+    position: relative; /* crucial for fade positioning */
+    display: flex;
+    align-items: center;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    padding: 0;  /* <- important: avoid internal padding here */
+    box-sizing: border-box;
+  }
+
+  .nav-wrapper::-webkit-scrollbar {
+    display: none;
   }
 
   .nav-categories {
   display: flex;
-  overflow-x: auto;
-  white-space: nowrap;
   gap: 1rem;
-  padding-left: 2.5rem; 
-  padding-right: 2.5rem; 
-  -webkit-overflow-scrolling: touch;
-  scrollbar-width: none;
-  scroll-padding-left: 1rem; /* ✅ Helps scrollIntoView not cut off first item */
+  width: max-content;
+  padding: 0 1rem;
+  padding-right: 3rem; /* 👈 Add extra space after last button */
 }
-
-  .nav-categories::-webkit-scrollbar {
-    display: none; /* Chrome/Safari */
-  }
-
-  .nav-categories::-webkit-scrollbar {
-  display: none;
-}
-
-  .nav-wrapper {
-    position: relative;
-    overflow: hidden;
-  }
-
-  .nav-fade-left,
-  .nav-fade-right {
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    width: 2rem;
-    pointer-events: none;
-    z-index: 1;
-  }
-
-  .nav-fade-left {
-    left: 0;
-    background: linear-gradient(to right, rgba(40, 40, 40, 0.8), rgba(0, 0, 0, 0));
-  }
-
-  .nav-fade-right {
-    right: 0;
-    background: linear-gradient(to left,  rgba(40, 40, 40, 0.8), rgba(0, 0, 0, 0));
-  }
 
   .category-btn {
     flex: 0 0 auto;
     background: none;
     border: none;
     color: white;
-    font-size: 1rem;
-    padding: 0.5rem 1rem;
-    opacity: 0.6;
+    font-size: 1.1rem;
+    padding: 0.6rem 1.4rem;
+    opacity: 0.75;
     border-bottom: 2px solid transparent;
     transition: 0.3s ease;
     white-space: nowrap;
@@ -177,15 +171,31 @@
 
   .category-btn.active {
     opacity: 1;
-    font-weight: bold;
+    font-weight: 600;
     border-bottom: 2px solid white;
   }
 
-  .mobile-brand {
-    font-size: 1.2rem;
-    font-weight: bold;
-    color: white;
-    margin-bottom: 0.5rem;
-  }
+  
+
+.nav-fade-left,
+.nav-fade-right {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2rem;
+  height: 100%;
+  z-index: 10;
+  pointer-events: none;
 }
 
+.nav-fade-left {
+  left: 0;
+  background: linear-gradient(to right, rgba(40, 40, 40, 0.9), transparent);
+}
+
+.nav-fade-right {
+  right: 0;
+  background: linear-gradient(to left, rgba(40, 40, 40, 0.9), transparent);
+}
+
+}

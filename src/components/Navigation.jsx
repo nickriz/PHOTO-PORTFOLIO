@@ -53,18 +53,34 @@ const Navigation = () => {
   // Update active category based on location
   useEffect(() => {
     if (location.state?.activeCategory !== undefined) {
+      sessionStorage.setItem('activeCategory', location.state.activeCategory); // <-- Add this
       setActiveCategory(location.state.activeCategory);
-    } else {
-      // Reset active category for all other pages
-      setActiveCategory(null);
     }
   }, [location]);
 
+useEffect(() => {
+  if (location.state?.activeCategory === undefined) {
+    const storedCategory = sessionStorage.getItem('activeCategory');
+    if (storedCategory !== null) {
+      setActiveCategory(Number(storedCategory));
+    }
+  }
+}, [location]);
+  
+  useEffect(() => {
+    const storedCategory = sessionStorage.getItem('activeCategory');
+    if(storedCategory){
+      setActiveCategory(storedCategory);
+    }
+  }, [])
+
   const handleCategoryClick = (index) => {
-    setActiveCategory(index);
-    navigate('/', { state: { activeCategory: index } });
-    setIsMobileMenuOpen(false);
-  };
+  sessionStorage.setItem('previousCategory', activeCategory);
+  sessionStorage.setItem('activeCategory', index); // <- Persist it
+  setActiveCategory(index);
+  navigate('/', { state: { activeCategory: index } });
+  setIsMobileMenuOpen(false);
+};
 
   const handleContactClick = () => {
     navigate('/contact');
@@ -118,31 +134,33 @@ const Navigation = () => {
             </nav>
           </>
         ) : (
-          <div className="mobile-header">
-            <div className="mobile-brand">YIANNOS MAROULAKIS</div>
-              <div className="nav-wrapper">
-                <div className="nav-fade-left"> </div>
-                  <nav className="nav-categories">
-                      {categories.slice(0, 4).map((cat, index) => (
-                        <button
-                          id={`mobile-cat-${index}`}
-                          key={cat.name}
-                          className={`category-btn ${index === activeCategory ? 'active' : ''}`}
-                          onClick={(e) => {
-                            document.getElementById(`mobile-cat-${index}`)?.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
-                            
-                            if (cat.name === 'Contact') handleContactClick();
-                            else if (cat.name === 'About') handleAboutClick();
-                            else handleCategoryClick(index);
-                          }}
-                        >
-                          {cat.name}
-                        </button>
-                      ))}
-                    </nav>
-              <div class="nav-fade-right"></div>
-           </div>
+        <div className="mobile-header">
+          <div className="mobile-brand">YIANNOS MAROULAKIS</div>
+          <div className="nav-wrapper">
+            <div className="nav-fade-left" />
+            <nav className="nav-categories">
+                {categories.map((cat, index) => (
+                  <button
+                    id={`mobile-cat-${index}`}
+                    key={cat.name}
+                    className={`category-btn ${index === activeCategory ? 'active' : ''}`}
+                    onClick={() => {
+                      document
+                        .getElementById(`mobile-cat-${index}`)
+                        ?.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+
+                      if (cat.name === 'Contact') handleContactClick();
+                      else if (cat.name === 'About') handleAboutClick();
+                      else handleCategoryClick(index);
+                    }}
+                  >
+                    {cat.name}
+                  </button>
+                ))}
+              </nav>
+            <div className="nav-fade-right" />
           </div>
+        </div>
         )}
       </header>
       {/* {isMobile && isMobileMenuOpen && (
